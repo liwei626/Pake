@@ -38,3 +38,10 @@ src-tauri/.cargo/
 src-tauri/.pake/
 src-tauri/gen
 *.tmp
+# npm/pnpm cache and global installs
+node_cache/
+node_global/
+node_modules/
+npm-debug.log
+.pnpm-store/
+.DS_Store
